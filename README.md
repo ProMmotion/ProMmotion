@@ -3,25 +3,27 @@
 Looking for a software engineer position in Auckland !
 
 ### Badges
-![Claude Code 101](https://academy.claude.com/verify/aa580427f8c48eea701fbc3fb8f6996e)
+[Claude Code 101](https://academy.claude.com/verify/aa580427f8c48eea701fbc3fb8f6996e)
 
 ### Stack
-![TS](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSu4bUDKjWXB0YTbPiJuW5V5tm2721u6myBRnEz9_tGQ&s=10)
-![GO](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Go_Logo_Blue.svg/1280px-Go_Logo_Blue.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail)
-![C#](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMvdJ54yf0PPYv9i3dPySbVOcfinRBWncOhe_917BNpWihcn45MoMr298&s=10)
+<img width="60" height="60" alt="typescript-light" src="https://github.com/user-attachments/assets/215126bd-c32c-4743-ba41-b5ce38dbbc50" />
+<img width="60" height="60" alt="go-light" src="https://github.com/user-attachments/assets/338e6ace-4842-48fa-a282-9fb63b4c15ec" />
+<img width="60" height="60" alt="csharp-light" src="https://github.com/user-attachments/assets/6a371d19-63ed-4a21-9042-a006faa16123" />
 
 ### FrontEnd
-![VUE](https://avatars.githubusercontent.com/u/6128107?s=200&v=4)
-![REACT](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/1280px-React-icon.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail)
-![ANGULAR](https://encryptedinfoweb.com/uploads/editor/angular-development.webp)
+<img width="60" height="60" alt="vuejs-light" src="https://github.com/user-attachments/assets/98f8896b-a27c-4494-929b-13253a0d337d" />
+<img width="60" height="60" alt="react-light" src="https://github.com/user-attachments/assets/cb32f6d3-eda8-4ada-9846-7c8a49e63826" />
+<img width="60" height="60" alt="angular-light" src="https://github.com/user-attachments/assets/ce705e33-e6e5-4738-86f2-f58e6ed8df94" />
 
 ### DB
-![MONGO](https://media.licdn.com/dms/image/v2/D5612AQFVA5U7wugDQw/article-cover_image-shrink_600_2000/B56ZmpfGq5H8AQ-/0/1759485128057?e=2147483647&v=beta&t=QOHDRhsYAEmaTNVasW_LDsIM9eVw3TXfCIdr_vgDT7g)
-![SQL](https://media.maplesystems.com/wp-content/uploads/2023/12/sql_data_base_with_logo.png)
+
+<img width="60" height="60" alt="mongodb-light" src="https://github.com/user-attachments/assets/a68c6813-1fc6-42bf-b351-e909d39f7ea4" />
+<img width="60" height="60" alt="mysql-light" src="https://github.com/user-attachments/assets/7fe05470-25c3-4e5c-b3cd-16673f20cd79" />
 
 ### Other
-![REDIS](https://miro.medium.com/v2/1*i1d88Q8NNrRv6kjf7Ssw4g.png)
-![DOCKER](https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxvHMT0riO5Ze2r4kAINc_2TZsaYzu9DrYmzh0RH40EuasQr7Z97gQ5YaRkZB07RScRU4BvcVpSuGx7Z5_Z5ElOk-&format=source)
+<img width="60" height="60" alt="redis-light" src="https://github.com/user-attachments/assets/9272050b-e983-4260-ba4a-30605c565a86" />
+<img width="60" height="60" alt="docker-light" src="https://github.com/user-attachments/assets/23bb50cf-6c35-44cb-bcae-85c5c35bc7e7" />
+
 
 <!--
 **ProMmotion/ProMmotion** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
