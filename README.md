@@ -24,6 +24,7 @@ Looking for a software engineer position in Auckland !
 <img width="60" height="60" alt="redis-light" src="https://github.com/user-attachments/assets/9272050b-e983-4260-ba4a-30605c565a86" />
 <img width="60" height="60" alt="docker-light" src="https://github.com/user-attachments/assets/23bb50cf-6c35-44cb-bcae-85c5c35bc7e7" />
 <img width="60" height="60" alt="git-light" src="https://github.com/user-attachments/assets/7f21dd3f-6920-42f1-a0bd-516258ddda2c" />
+<img width="60" height="60" alt="json-light" src="https://github.com/user-attachments/assets/e28ca9bc-6917-4238-a13b-421b62fb2dd2" />
 
 <!--
 **ProMmotion/ProMmotion** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
